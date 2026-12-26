@@ -1,0 +1,30 @@
+name: starlive_flutter
+description: StarLive Flutter cross-platform migration
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.10.0
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.1
+  video_player: ^2.9.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/web/
+    - assets/web/media/
+    - assets/web/skins/
+    - assets/web/skins/avatar_frames/
+    - assets/web/skins/fanlevel/
+    - assets/web/skins/fan_lv_v1/
+    - assets/web/skins/fan_lv_v2/
+    - assets/web/skins/level_icons/
+    - assets/data/
+    - assets/gifts/
